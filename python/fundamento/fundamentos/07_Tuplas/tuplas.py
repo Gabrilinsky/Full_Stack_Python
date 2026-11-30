@@ -18,30 +18,43 @@ gato = ("Miu", 5, "persa", False)
 # Para consultar la información de una tupla lo hacemos a través de su índice, tal como lo hacíamos con las listas.
 
 print(gato[0]) #Imprime: Miu
+print(gato[2])
 # Recuerda que las tuplas son inmutables, por lo que al intentar cambiar el valor de algún índice obtendremos un TypeError:
 
-gato[0] = "Michi" #ERROR: TypeError: 'tuple' object does not support item assignment
+
+# gato[0] = "Michi" #ERROR: TypeError: 'tuple' object does not support item assignment
 # A pesar de esto, podemos agregar elementos a las tuplas o hacer slicing.
 
 gato = gato + ("4.1",)
 print(gato) #Imprime: ('Miu', 5, 'persa', False, '4.1')
 # 🛠️ Funciones integradas
 #En el capítulo anterior mencionamos algunas funciones integradas para secuencias. Estas funciones podrán utilizarse para las tuplas también. Las más comunes son:
-
+numeros =(2,10,20,5,29)
 # len(secuencia): devuelve la longitud (cantidad de elementos) de una secuencia.
+print(numeros)
+print("Longitud de tupla:", len(numeros))
 # max(secuencia): devuelve el valor más alto en una secuencia.
+print("numero mayor es:", max(numeros))
 # min(secuencia): devuelve el valor más bajo en una secuencia.
+print("numero mayor es:", min(numeros))
 # sorted(secuencia): devuelve una secuencia ordenada.
+numerosordenados = sorted(numeros)
+print("Numeros ordenados:", numerosordenados)
 # sum(secuencia): devuelve la suma de los valores de la secuencia.
+suma = sum(numeros)
+print("la suma de numero es:", suma)
 # Encuentra más funciones integradas para las secuencias aquí.
 
 # 🧮 Tupla como valores return
 # En los próximos capítulos aprenderás sobre funciones, a través de ellas podemos devolver un valor. Pero habrá ocasiones en que necesitemos devolver más de un valor, para esto podemos utilizar una tupla. Esta va a permitir agrupar más de un valor y devolverlos juntos. Por ejemplo, imaginemos que necesitamos una función que te regrese la sumatoria y la multiplicación de dos números:
 
+
 def suma_multiplicacion(x, y):
    suma = x + y
    multiplicacion = x * y
    return (suma, multiplicacion)
+
+print(suma_multiplicacion(5,5))
 # ❓ ¿Por qué usar tuplas?
 # Inicialmente, las tuplas pueden parecer más complicadas para la manipulación de información, entonces ¿por qué utilizaría una tupla y no una lista?
 

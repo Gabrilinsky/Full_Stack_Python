@@ -46,7 +46,8 @@ print(lista_grande[3:6]) #Imprime:[8, 10, 12]
 # len(secuencia): Regresa la cantidad de elementos en la secuencia.
 vocales = ['a', 'e', 'i', 'o', 'u']
 print(len(vocales)) #Imprime: 5
- 
+
+
 
 # 📏 Ejemplos de funciones para secuencias
 # len(secuencia): devuelve la longitud (cantidad de elementos) de una secuencia.
@@ -67,3 +68,10 @@ print(frozen) #Imprime: ['Elsa', 'Anna']
 # list.index(valor): # devuelve el índice (posición) del valor dado si existe en la lista y genera un error si no existe.
 # list.reverse(): # invierte el orden de los elementos, en su lugar.
 # list.sort(): # ordena los elementos de menor a mayor, o alfabéticamente para cadenas
+
+listaSeries = ["Power Rangers", "Demon Slayer", "Ben 10", "Naruto", "Cobra Kai"]
+listaSeries.pop()
+print(listaSeries)
+# list.index(valor): devuelve el indice (posición)
+# list.reverse():ordena los elementos de menor a mayor
+# o alfabéticamente para cadenas
