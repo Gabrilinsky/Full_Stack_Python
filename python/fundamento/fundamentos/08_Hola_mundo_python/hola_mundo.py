@@ -86,3 +86,15 @@ palabra2 = letras[15] + letras[8] + letras[2] + letras[1]
 palabra3 = letras[11] + letras[10]
 palabra4 = letras[13] + letras[8] + letras[21]
 print(palabra1, palabra2, palabra3, palabra4)
+
+palabra1 =letras[2].upper() + letras[21]
+print(palabra1)
+
+palabra2 = letras[9].upper() + letras[21] + letras[2] + letras[11] + letras[1]+ letras[7]
+print(palabra2)
+
+palabra3 = letras[0] + letras[1] + letras[5] + letras[3]
+print(palabra3)
+
+palabra4 = letras[1].upper() + letras[10] + letras[3]
+print(palabra4)
