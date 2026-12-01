@@ -9,7 +9,7 @@
 # (tu código aquí)
 
 
-
+print("Hola, Mundo")
 
 # 2. Imprime "Hola, Valeria" con el nombre en una variable
 #    a) Concatenación usando comas
@@ -20,11 +20,11 @@ nombre = "Valeria"
 
 # a) Usando comas
 # (tu código aquí)
-
+print("Hola", nombre)
 
 # b) Usando +
 # (tu código aquí)
-
+print( "Hola, " + nombre)
 
 
 
@@ -38,6 +38,7 @@ numero = 156
 # a) Usando comas
 # (tu código aquí)
 
+print("Hola", numero)
 
 # b) Usando +
 # (tu código aquí)
@@ -56,11 +57,11 @@ comida2 = "hamburguesa"
 
 # a) Con .format()
 # (tu código aquí)
-
+print("me encanta comer {} e {}".format, comida2)
 
 # b) Con f-string
 # (tu código aquí)
-
+print(f"Me encanta a comer {comida1} e {comida2}")
 
 
 
@@ -68,3 +69,20 @@ comida2 = "hamburguesa"
 # Ejemplo: .upper(), .lower(), .replace(), etc.
 # ---------------------------------------------------------------
 # (tu código aquí)
+comidafav = "Lasaña"
+print(f"ME ENCANTA COMER {comida1.upper()} Y {comida2.upper()}")
+
+#Desafio extra:
+# Crear una lista con las letras separadas de la palabra 
+# "Parangaricultirimicuaro"
+# Crear  4 variables con palabras utilizando las letras
+# De estalista. (utilizando posiciones)
+#Uniendolas en una frase final
+
+letras = list("Parangaricultirimicuaro")
+print(letras)
+palabra1 = letras[15] + letras[1] + letras[13] + letras[8] + letras[21]
+palabra2 = letras[15] + letras[8] + letras[2] + letras[1]
+palabra3 = letras[11] + letras[10]
+palabra4 = letras[13] + letras[8] + letras[21]
+print(palabra1, palabra2, palabra3, palabra4)
