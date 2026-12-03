@@ -6,8 +6,6 @@
 
 # Familiarizarse con los métodos integrados de los diccionarios
 
-# https://youtu.be/L99ONARis1s
-
 # El diccionario en Python es una estructura de datos que nos permite almacenar contenido a través de una llave (o clave) y un valor, a estos pares les llamamos ítems o elementos. Si estás familiarizado con lenguajes de programación también son conocidos como objetos, mapas de hash o matrices asociativas.
 
 # Algunas características de los diccionarios son:
@@ -72,9 +70,9 @@ pintor = {
 escuela = {
    "nombre": "Coding Dojo LATAM",
    "profesores": [
-       {"nombre": "Alfredo", "apellido": "Salazar", "cursos": ["Python", "Java"]},
-       {"nombre": "Valeria", "apellido": "Romero", "cursos": ["Fundamentos", "Java"]},
-       {"nombre": "Marcelo", "apellido": "Argotti", "cursos":["MERN", "Python"]}
+      {"nombre": "Alfredo", "apellido": "Salazar", "cursos": ["Python", "Java"]},
+      {"nombre": "Valeria", "apellido": "Romero", "cursos": ["Fundamentos", "Java"]},
+      {"nombre": "Marcelo", "apellido": "Argotti", "cursos":["MERN", "Python"]}
    ]
 }
 # 🧰 Funciones y métodos integrados
